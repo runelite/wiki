@@ -80,6 +80,7 @@ For security, stability and reviewability reasons, hub plugins are forbidden fro
   * Creating your own instance of `OkHttp`
       * Instead, inject the client's instance
   * Using `net.runelite` as your package
+  * Submitting code that is minified or obfuscated in any way
 
 Violating the above requirements will prevent us from being able to fully review the source code and therefore the behavior of your plugin.
 
