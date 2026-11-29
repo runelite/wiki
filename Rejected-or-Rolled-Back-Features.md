@@ -45,7 +45,7 @@ Jagex has requested removal of certain features, and current discussion of featu
     * Swing components such as the root Frame or sidebar
 * Plugins which modify other plugin's configs
 * Plugins that significantly alter in-game content or assets. This undermines Jagex's presentation of the game and can cause moderation issues and outcomes that break Jagex's plugin rules.
-* Plugins that solely introduce standalone content or user experiences that don't meaningfully relate to or integrate with in-game activities. Plugins of this nature are out-of-scope for the hub and unnecessarily consume reviewer cycles.
+* Plugins that introduce standalone content or user experiences that don't meaningfully relate to or integrate with in-game activities. Plugins of this nature are out-of-scope for the hub and unnecessarily consume reviewer cycles.
 
 #### Menu Entry Swapping
 * `Conditional menu entry removing`: This can be overpowered in some cases (hiding attack options on NPCs/players based on some conditions, like it being friend or it being specific type of NPC).
