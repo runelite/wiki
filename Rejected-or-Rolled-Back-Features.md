@@ -66,6 +66,7 @@ For security, stability and reviewability reasons, hub plugins are forbidden fro
   * `Desktop.browse`
       * However, `LinkBrowser.browse` is allowed
   * `Thread.interrupt` or `Thread.sleep`
+  * `System.getenv`
   * `Client.menuAction`
     * Except for the 1 exception mentioned below
   * Use of `java.io` file APIs
